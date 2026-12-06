@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=210&section=header&text=Radoan%20Asif&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Developer%20Dashboard&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Radoan Asif Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=210&section=header&text=%F0%9D%95%BD%F0%9D%96%86%F0%9D%96%89%F0%9D%96%94%F0%9D%96%86%F0%9D%96%93%20%F0%9D%95%AC%F0%9D%96%98%F0%9D%96%8E%F0%9D%96%8B&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Developer%20Dashboard&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="𝕽𝖆𝖉𝖔𝖆𝖓 𝕬𝖘𝖎𝖋 Header Banner" />
 </div>
 
 <div align="center">
@@ -29,7 +29,7 @@
 
 ```ts
 const developer = {
-  name: "Radoan Asif",
+  name: "𝕽𝖆𝖉𝖔𝖆𝖓 𝕬𝖘𝖎𝖋",
   role: "Full-Stack Web Developer",
   frontend: ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"],
   backend: ["Node.js", "Express", "REST APIs", "PostgreSQL", "MongoDB"],
@@ -73,7 +73,7 @@ const developer = {
 <br />
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=radoan-asif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Radoan Asif GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=radoan-asif&custom_title=%F0%9D%95%BD%F0%9D%96%86%F0%9D%96%89%F0%9D%96%94%F0%9D%96%86%F0%9D%96%93%20%F0%9D%95%AC%F0%9D%96%98%F0%9D%96%8E%F0%9D%96%8B%20Stats&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="𝕽𝖆𝖉𝖔𝖆𝖓 𝕬𝖘𝖎𝖋 GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radoan-asif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
@@ -133,7 +133,7 @@ const developer = {
 
 <div align="center">
   <a href="https://github.com/radoan-asif">
-    <img src="https://img.shields.io/badge/GitHub-radoan--asif-181717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-%F0%9D%95%BD%F0%9D%96%86%F0%9D%96%89%F0%9D%96%94%F0%9D%96%86%F0%9D%96%93_%F0%9D%95%AC%F0%9D%96%98%F0%9D%96%8E%F0%9D%96%8B-181717?style=for-the-badge&logo=github&logoColor=ffffff" alt="𝕽𝖆𝖉𝖔𝖆𝖓 𝕬𝖘𝖎𝖋 GitHub Profile" />
   </a>
 </div>
 
